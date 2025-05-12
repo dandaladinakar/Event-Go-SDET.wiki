@@ -1,7 +1,7 @@
 # Registration Page
 
 ## Overview
-The User Registration Page is the entry point for customers to create an account on the Towner Application. This document outlines the functional and technical requirements for ensuring a seamless, secure, and user-friendly registration process.
+The User Registration Page is the entry point for customers to create an account on the EventGo Application. This document outlines the functional and technical requirements for ensuring a seamless, secure, and user-friendly registration process.
 
 ---
 
