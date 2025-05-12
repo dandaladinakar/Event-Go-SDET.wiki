@@ -1,7 +1,7 @@
 # Login Module
 
 ## Overview
-The User Login Module allows customers to securely log in to the Towner Application using email or mobile number. This document outlines the functional and technical requirements for ensuring a secure, seamless, and user-friendly login experience.
+The User Login Module allows customers to securely log in to the EventGo Application using email or mobile number. This document outlines the functional and technical requirements for ensuring a secure, seamless, and user-friendly login experience.
 
 ---
 
