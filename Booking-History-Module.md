@@ -1,7 +1,7 @@
 # Booking History Module
 
 ## Overview
-The **Booking History Module** allows users to view past and upcoming event bookings within the **Towner Application**. This feature enables users to track their **ticket purchases, event details, payment status,** and **booking history** in a structured manner.
+The **Booking History Module** allows users to view past and upcoming event bookings within the **EventGo Application**. This feature enables users to track their **ticket purchases, event details, payment status,** and **booking history** in a structured manner.
 
 ---
 
